@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Veristack document liveness demo</title>
+<link rel="stylesheet" href="common.css" />
+<style>
+  .docsamples { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+  .docsamples button { text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 7px; padding: 6px 10px; cursor: pointer; font: inherit; font-size: 13px; }
+  .docsamples button:hover { border-color: var(--accent); }
+  .pages { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .pages img { max-height: 160px; max-width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; margin-top: 4px; min-width: 120px; }
+  .bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+  .bar.bad i { background: var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Veristack | Document liveness</h1>
+  <span>Is this a genuine original, or a printed copy, screen replay or swapped portrait? The browser calls a local proxy that adds your API key.</span>
+</header>
+
+<main>
+  <section class="active">
+    <form class="card" id="liveness-form">
+      <h2>Check a document</h2>
+      <p class="hint"><code class="ep">POST /documents/liveness</code> One image in, a decision and a score per attack out.</p>
+      <label>Document photo</label>
+      <input type="file" name="image" accept="image/*" required />
+      <label>Sample documents</label>
+      <div class="docsamples" id="samples"></div>
+      <button class="btn">Check document</button>
+    </form>
+    <div class="card" id="liveness-out"><p class="hint">Upload a document photo, or pick a sample.</p></div>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

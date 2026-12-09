@@ -1,0 +1,5 @@
+Sample images
+
+doc-*.jpg
+  Specimen documents with sample data. They do not belong to real people.
+  They are used only to demonstrate the API.
