@@ -10,7 +10,7 @@
 
 Ruby 3.0+ client and runnable scripts for the [Veristack document liveness API](https://veristack.id/apis/document-liveness?utm_source=github&utm_medium=readme&utm_campaign=document-liveness-api-ruby&utm_content=intro), built on the standard library (`net/http`, no gems for the client). A local browser demo is included. `document_liveness` checks that a photo of an ID shows a genuine physical original and not a printed copy, a screen replay or a document with a swapped portrait. You get a decision and a score per attack.
 
-Looking for another language? See [document-liveness-api-javascript](https://github.com/veristack-ai/document-liveness-api-javascript), [document-liveness-api-python](https://github.com/veristack-ai/document-liveness-api-python) and [document-liveness-api-go](https://github.com/veristack-ai/document-liveness-api-go).
+Looking for another language? See [document-liveness-api-javascript](https://github.com/veristack-id/document-liveness-api-javascript), [document-liveness-api-python](https://github.com/veristack-id/document-liveness-api-python) and [document-liveness-api-go](https://github.com/veristack-id/document-liveness-api-go).
 
 **[API reference](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=document-liveness-api-ruby&utm_content=quicklinks#document-liveness)** |
 **[Try it in the browser](https://veristack.id/playground?utm_source=github&utm_medium=readme&utm_campaign=document-liveness-api-ruby&utm_content=quicklinks)** |
@@ -76,7 +76,7 @@ Errors are `Veristack::Error` exceptions with `status`, `code`, `message` and `r
 - The result has a `decision` (`genuine` or `suspected_attack`), the `flagged` attacks, a `scores` object (`portrait_replacement`, `printed_copy`, `screen_replay`), the `policy` that was applied and `warnings`.
 - A higher score means that attack is less likely. A `null` score was not checked.
 - Send one image per call. For a two-sided ID, check the front and the back separately.
-- Document liveness says whether the document is a genuine original. It does not read the data. To read the fields, see the [ID document verification examples](https://github.com/veristack-ai/id-document-verification-api-ruby).
+- Document liveness says whether the document is a genuine original. It does not read the data. To read the fields, see the [ID document verification examples](https://github.com/veristack-id/id-document-verification-api-ruby).
 - Pass your own `threshold` once you have test data.
 - Errors look like `{"error": {"code", "message"}, "request_id"}`. `401` means a bad key, `402` a balance that is too low and `503` an engine that can't serve the request right now. Quote the `request_id` if you contact support.
 
@@ -104,11 +104,11 @@ No. Reading names, numbers and the MRZ is `POST /documents/read`. You can also r
 
 | API | JavaScript | Python | Go | Ruby |
 |---|---|---|---|---|
-| Face recognition | [JavaScript](https://github.com/veristack-ai/face-recognition-api-javascript) | [Python](https://github.com/veristack-ai/face-recognition-api-python) | [Go](https://github.com/veristack-ai/face-recognition-api-go) | [Ruby](https://github.com/veristack-ai/face-recognition-api-ruby) |
-| Face liveness | [JavaScript](https://github.com/veristack-ai/face-liveness-api-javascript) | [Python](https://github.com/veristack-ai/face-liveness-api-python) | [Go](https://github.com/veristack-ai/face-liveness-api-go) | [Ruby](https://github.com/veristack-ai/face-liveness-api-ruby) |
-| ID document verification | [JavaScript](https://github.com/veristack-ai/id-document-verification-api-javascript) | [Python](https://github.com/veristack-ai/id-document-verification-api-python) | [Go](https://github.com/veristack-ai/id-document-verification-api-go) | [Ruby](https://github.com/veristack-ai/id-document-verification-api-ruby) |
-| Document liveness | [JavaScript](https://github.com/veristack-ai/document-liveness-api-javascript) | [Python](https://github.com/veristack-ai/document-liveness-api-python) | [Go](https://github.com/veristack-ai/document-liveness-api-go) | **this repo** |
-| Synthetic test documents | [JavaScript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript) | [Python](https://github.com/veristack-ai/synthetic-test-documents-api-python) | [Go](https://github.com/veristack-ai/synthetic-test-documents-api-go) | [Ruby](https://github.com/veristack-ai/synthetic-test-documents-api-ruby) |
+| Face recognition | [JavaScript](https://github.com/veristack-id/face-recognition-api-javascript) | [Python](https://github.com/veristack-id/face-recognition-api-python) | [Go](https://github.com/veristack-id/face-recognition-api-go) | [Ruby](https://github.com/veristack-id/face-recognition-api-ruby) |
+| Face liveness | [JavaScript](https://github.com/veristack-id/face-liveness-api-javascript) | [Python](https://github.com/veristack-id/face-liveness-api-python) | [Go](https://github.com/veristack-id/face-liveness-api-go) | [Ruby](https://github.com/veristack-id/face-liveness-api-ruby) |
+| ID document verification | [JavaScript](https://github.com/veristack-id/id-document-verification-api-javascript) | [Python](https://github.com/veristack-id/id-document-verification-api-python) | [Go](https://github.com/veristack-id/id-document-verification-api-go) | [Ruby](https://github.com/veristack-id/id-document-verification-api-ruby) |
+| Document liveness | [JavaScript](https://github.com/veristack-id/document-liveness-api-javascript) | [Python](https://github.com/veristack-id/document-liveness-api-python) | [Go](https://github.com/veristack-id/document-liveness-api-go) | **this repo** |
+| Synthetic test documents | [JavaScript](https://github.com/veristack-id/synthetic-test-documents-api-javascript) | [Python](https://github.com/veristack-id/synthetic-test-documents-api-python) | [Go](https://github.com/veristack-id/synthetic-test-documents-api-go) | [Ruby](https://github.com/veristack-id/synthetic-test-documents-api-ruby) |
 
 ## About Veristack
 
