@@ -1,12 +1,11 @@
 # Document liveness API client for Ruby: detect printed copies, screen replays and swapped portraits on IDs
 
+[![CI](https://github.com/veristack-id/document-liveness-api-ruby/actions/workflows/ci.yml/badge.svg)](https://github.com/veristack-id/document-liveness-api-ruby/actions/workflows/ci.yml)
 ![Ruby 3.0+](https://img.shields.io/badge/ruby-%3E%3D3.0-CC342D?logo=ruby&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![API docs](https://img.shields.io/badge/docs-veristack.id-155737)](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=document-liveness-api-ruby&utm_content=badge#document-liveness)
 
 [![Sign in with GitHub to get a free API key](https://img.shields.io/badge/Free%20API%20key-Sign%20in%20with%20GitHub%20%E2%86%92-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-doclive-rb&next=/account)
-
-**New to Veristack?** [Sign in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-doclive-rb&next=/account) and your API key and free starting balance are ready in your account.
 
 Ruby 3.0+ client and runnable scripts for the [Veristack document liveness API](https://veristack.id/apis/document-liveness?utm_source=github&utm_medium=readme&utm_campaign=document-liveness-api-ruby&utm_content=intro), built on the standard library (`net/http`, no gems for the client). A local browser demo is included. `document_liveness` checks that a photo of an ID shows a genuine physical original and not a printed copy, a screen replay or a document with a swapped portrait. You get a decision and a score per attack.
 
@@ -45,7 +44,7 @@ ruby examples/base64_input.rb id.jpg                      # same call, image sen
 
 ## Browser demo
 
-The demo runs with your own key. If you do not have one yet, you can [get a free API key by signing in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-doclive-rb&next=/account).
+The demo runs with your own API key, read from `.env`.
 
 ```bash
 bundle exec ruby web/server.rb   # http://localhost:3064
